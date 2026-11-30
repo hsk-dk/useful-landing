@@ -106,7 +106,7 @@ section.projects{position:relative;padding:clamp(64px,10vw,120px) clamp(20px,4vw
 .card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--x,50%) var(--y,0%),rgba(107,163,255,.2),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
 .card:hover{transform:translateY(-6px);box-shadow:0 2px 4px rgba(36,49,64,.05),0 28px 50px -20px rgba(68,110,168,.55)}
 .card:hover::before{opacity:1}
-.card.wide{grid-column:span 3}
+.card.half{grid-column:span 3}
 .card.hero-card{grid-column:span 4;background:linear-gradient(135deg,#1e3a64,#446ea8);color:#fff;border:0}
 .card.hero-card .desc,.card.hero-card .meta{color:rgba(255,255,255,.85)}
 .card.hero-card .chip{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.25)}
@@ -154,8 +154,8 @@ footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px cla
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 
-@media (max-width:900px){.card,.card.wide{grid-column:span 3}.card.hero-card{grid-column:span 6}}
-@media (max-width:620px){.grid{grid-template-columns:1fr}.card,.card.wide,.card.hero-card{grid-column:auto}.navlinks a:not(.gh){display:none}}
+@media (max-width:900px){.card,.card.half{grid-column:span 3}.card.hero-card{grid-column:span 6}}
+@media (max-width:620px){.grid{grid-template-columns:1fr}.card,.card.half,.card.hero-card{grid-column:auto}.navlinks a:not(.gh){display:none}}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
   .eyebrow,.lede,.cta,.scrollcue{opacity:1}.reveal{opacity:1;transform:none}
@@ -221,7 +221,7 @@ footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px cla
   <div class="sec-head reveal">
     <div>
       <h2>Projects</h2>
-      <p>Integrations, blueprints and apps you can install and put to use. Everything is open source and lives on GitHub.</p>
+      <p>Integrations, blueprints and apps you can install and put to use. The code is open source on GitHub wherever it is public.</p>
     </div>
   </div>
 
@@ -244,7 +244,16 @@ footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px cla
       <p class="desc">Your water usage hour by hour from forsyningonline.dk, straight into Home Assistant. Unofficial.</p>
       <div class="meta"><span class="chip">Home Assistant</span><span class="chip">Water</span><span class="stat"></span></div>
     </a>
-    <a class="card reveal" data-cat="ha" data-repo="useful-blueprints" href="https://github.com/hsk-dk/useful-blueprints">
+    <a class="card half reveal" href="https://overlap.useful.dk">
+      <div class="top">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg></div>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div><h3>Overlap</h3><div class="repo">overlap.useful.dk</div></div>
+      <p class="desc">Find the time when most people in a group can meet. The organiser proposes times and shares a link; participants answer yes, if needed or no, with no account. Overlap ranks the times and shows who is missing. Danish and English interface.</p>
+      <div class="meta"><span class="chip live">Live app</span><span class="chip">Web app</span><span class="chip">No sign-up</span></div>
+    </a>
+    <a class="card half reveal" data-cat="ha" data-repo="useful-blueprints" href="https://github.com/hsk-dk/useful-blueprints">
       <div class="top">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></div>
         <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -253,7 +262,7 @@ footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px cla
       <p class="desc">Ready-made automations with one-click import: IKEA remotes with fade, a reading light, “window open too long” alerts and maintenance reminders.</p>
       <div class="meta"><span class="chip">Home Assistant</span><span class="chip">YAML</span><span class="stat"></span></div>
     </a>
-    <a class="card reveal" data-cat="app" data-repo="kvittering-app" href="https://github.com/hsk-dk/kvittering-app">
+    <a class="card half reveal" data-cat="app" data-repo="kvittering-app" href="https://github.com/hsk-dk/kvittering-app">
       <div class="top">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></div>
         <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -262,7 +271,7 @@ footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px cla
       <p class="desc">PWA for association receipts: snap a photo, enter the amount and send it to the treasurer. Danish interface.</p>
       <div class="meta"><span class="chip live">Live demo</span><span class="chip">PWA</span><span class="stat"></span></div>
     </a>
-    <a class="card reveal" data-cat="app" data-repo="cornhone-useful" href="https://github.com/hsk-dk/cornhone-useful">
+    <a class="card half reveal" data-cat="app" data-repo="cornhone-useful" href="https://github.com/hsk-dk/cornhone-useful">
       <div class="top">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".5"/></svg></div>
         <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -283,7 +292,7 @@ footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px cla
   <div class="support-card">
     <div>
       <h3 id="support-title">Did any of this make your day a little easier?</h3>
-      <p>Everything here is free and open source, and it will stay that way. If you like, you can say thanks with a coffee. It helps me keep the integrations up to date. A star on GitHub and a bug report help too.</p>
+      <p>The open-source projects here are free, and they will stay that way. If you like, you can say thanks with a coffee. It helps me keep the integrations up to date. A star on GitHub and a bug report help too.</p>
     </div>
     <a class="btn coffee" href="https://www.buymeacoffee.com/hskdk">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 2v2M12 2v2"/></svg>
