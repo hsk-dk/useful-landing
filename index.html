@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='40 40 200 150' fill='none' stroke='%23446ea8' stroke-linecap='square'%3E%3Crect x='45' y='45' width='190' height='140' stroke-width='16'/%3E%3Cpath d='M55 55L225 110M55 90L225 145M55 125L225 180M95 55V185M150 55V185' stroke-width='10'/%3E%3C/svg%3E">
 <title>Useful – Ideas engineered at home</title>
 <meta name="description" content="Useful: small, useful projects built at home. Home Assistant integrations, apps and a shared design system. Open source on GitHub.">
 <style>
@@ -25,8 +26,7 @@ a{color:inherit;text-decoration:none}
 nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,4vw,48px);color:#fff;transition:background .3s,backdrop-filter .3s}
 nav.solid{background:rgba(22,38,63,.72);backdrop-filter:blur(14px) saturate(1.4)}
 .wordmark{font-weight:800;letter-spacing:.06em;font-size:1.05rem;display:flex;align-items:center;gap:10px}
-.wordmark i{width:22px;height:16px;border:2px solid #fff;display:block;position:relative;opacity:.9}
-.wordmark i::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 46%,#fff 46% 54%,transparent 54%)}
+.wordmark .mark{width:27px;height:20px;display:block;flex:none}
 .navlinks{display:flex;gap:6px;align-items:center;font-size:.9rem}
 .navlinks a{padding:8px 14px;border-radius:99px;transition:background .2s}
 .navlinks a:hover{background:rgba(255,255,255,.14)}
@@ -146,7 +146,7 @@ section.projects{position:relative;padding:clamp(64px,10vw,120px) clamp(20px,4vw
 .btn.coffee:hover{transform:translateY(-2px);box-shadow:0 10px 26px -8px rgba(255,200,0,.8)}
 footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px clamp(20px,4vw,48px) 40px}
 .foot{max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:end}
-.foot strong{display:block;color:#fff;font-size:1.4rem;letter-spacing:.04em;font-weight:800}
+.foot strong{display:flex;align-items:center;gap:10px;color:#fff;font-size:1.4rem;letter-spacing:.04em;font-weight:800}
 .foot em{font-family:Georgia,serif;letter-spacing:.18em;font-size:.8rem;text-transform:uppercase;color:var(--sky-soft)}
 .foot a:hover{color:#fff;text-decoration:underline}
 .foot small{display:block;margin-top:6px;opacity:.65}
@@ -167,7 +167,7 @@ footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px cla
 <a class="skip" href="#projects">Skip to projects</a>
 
 <nav id="nav">
-  <a class="wordmark" href="#top"><i></i>USEFUL</a>
+  <a class="wordmark" href="#top"><svg class="mark" viewBox="40 40 200 150" fill="none" stroke="currentColor" stroke-linecap="square" aria-hidden="true"><rect x="45" y="45" width="190" height="140" stroke-width="16"/><path d="M55 55L225 110M55 90L225 145M55 125L225 180M95 55V185M150 55V185" stroke-width="10"/></svg>USEFUL</a>
   <div class="navlinks">
     <a href="#projects">Projects</a>
     <a class="gh" href="https://github.com/hsk-dk">GitHub ↗</a>
@@ -303,7 +303,7 @@ footer{background:var(--blue-night);color:rgba(255,255,255,.78);padding:56px cla
 
 <footer>
   <div class="foot">
-    <div><strong>USEFUL</strong><em>Ideas engineered at home</em><small>© <span id="yr">2026</span> useful.dk</small></div>
+    <div><strong class="wordmark"><svg class="mark" viewBox="40 40 200 150" fill="none" stroke="currentColor" stroke-linecap="square" aria-hidden="true"><rect x="45" y="45" width="190" height="140" stroke-width="16"/><path d="M55 55L225 110M55 90L225 145M55 125L225 180M95 55V185M150 55V185" stroke-width="10"/></svg>USEFUL</strong><em>Ideas engineered at home</em><small>© <span id="yr">2026</span> useful.dk</small></div>
     <div style="display:flex;gap:22px;flex-wrap:wrap"><a href="https://www.buymeacoffee.com/hskdk">Support the work ☕</a><a href="https://github.com/hsk-dk">github.com/hsk-dk ↗</a></div>
   </div>
 </footer>
